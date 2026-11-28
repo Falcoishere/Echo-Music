@@ -44,9 +44,10 @@ Firebase is used for analytics and crash reporting. If you want to use these fea
 
 1. Create a Firebase project at [Firebase Console](https://console.firebase.google.com/)
 2. Add an Android app to your Firebase project
-3. Download the `google-services.json` file
-4. Place it in the `app/` directory
+3. Copy the provided Firebase configuration template:
 
+   ```bash
+   cp app/google-services.json.template app/google-services.json
 **Note:** If you skip Firebase setup, the app will still build and run, but analytics and crash reporting will be disabled.
 
 ### 4. Configure Release Signing (Optional)

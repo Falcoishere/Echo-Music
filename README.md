@@ -34,7 +34,10 @@ Echo Music delivers a seamless, premium listening experience by leveraging YouTu
 
 ## Table of Contents
 
+- [Achievements](#achievements)
 - [Overview](#overview)
+- [Community](#community)
+- [Sponsor](#sponsor)
 - [Screenshots](#screenshots)
 - [Features](#features)
 - [Echo Connect (Cross-Device Sync & Handoff)](#echo-connect-cross-device-sync--handoff)
@@ -44,7 +47,7 @@ Echo Music delivers a seamless, premium listening experience by leveraging YouTu
 - [Support the Project](#support-the-project)
 - [Contributors](#contributors)
 - [Special Thanks](#special-thanks)
-
+- [Legal Disclaimer & Terms of Use](#legal-disclaimer--terms-of-use)
 ---
 
 ## Screenshots

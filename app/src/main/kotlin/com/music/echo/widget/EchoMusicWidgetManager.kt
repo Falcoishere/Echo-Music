@@ -95,7 +95,7 @@ constructor(
       albumArt = artworkUri?.let { loadAlbumArt(it, 400) }
       circularAlbumArt = albumArt?.let { getCircularBitmap(it) }
       roundedAlbumArt = albumArt?.let { getRoundedCornerBitmap(it, 36f) }
-      bannerAlbumArt = albumArt?.let { getRoundedCornerBitmap(it, 44f) }
+      bannerAlbumArt = albumArt
       accentColor = extractAccentColor(albumArt)
       // Update cache
       cachedArtworkUri = artworkUri
@@ -1165,6 +1165,10 @@ constructor(
 
     views.setImageViewBitmap(
       R.id.widget_album_art,
+      bannerAlbumArt ?: getRoundedDefaultIcon(44f),
+    )
+    views.setImageViewBitmap(
+      R.id.widget_thumbnail_art,
       bannerAlbumArt ?: getRoundedDefaultIcon(44f),
     )
 

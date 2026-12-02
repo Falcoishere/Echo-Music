@@ -663,6 +663,20 @@
                 android:name="android.appwidget.provider"
                 android:resource="@xml/echo_slim_widget_info" />
         </receiver>
+        <!-- Echo Dubfast Widget -->
+<receiver
+    android:name=".widget.EchoDubfastWidgetReceiver"
+    android:exported="true"
+    android:label="Echo Dubfast">
+
+    <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+    </intent-filter>
+
+    <meta-data
+        android:name="android.appwidget.provider"
+        android:resource="@xml/echo_dubfast_widget_info" />
+</receiver>
 
         <!-- Echo Vinyl Square Turntable Widget (2x2/3x3) -->
         <receiver

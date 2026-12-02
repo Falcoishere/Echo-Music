@@ -237,6 +237,26 @@ constructor(
           accentColor,
           vinylAngle,
         )
+            // Echo Dubfast Widget
+    val dubfastComponent =
+      ComponentName(context, EchoDubfastWidgetReceiver::class.java)
+    val dubfastWidgetIds = appWidgetManager.getAppWidgetIds(dubfastComponent)
+
+    if (dubfastWidgetIds.isNotEmpty()) {
+      val dubfastViews = RemoteViews(context.packageName, R.layout.widget_dubfast)
+
+      dubfastViews.setTextViewText(R.id.dubfast_song_title, title)
+      dubfastViews.setTextViewText(R.id.dubfast_artist_name, artist)
+
+      dubfastViews.setImageViewBitmap(
+        R.id.dubfast_album_art,
+        circularAlbumArt ?: getCircularDefaultIcon(),
+      )
+
+      dubfastWidgetIds.forEach { widgetId ->
+        appWidgetManager.updateAppWidget(widgetId, dubfastViews)
+      }
+    }
       vinylWidgetIds.forEach { widgetId ->
         appWidgetManager.updateAppWidget(widgetId, vinylViews)
       }

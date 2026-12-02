@@ -1,0 +1,85 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingStart="12dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="9dp"
+    android:paddingBottom="9dp"
+    android:background="@drawable/widget_dubfast_background">
+
+    <ImageView
+        android:id="@+id/dubfast_album_art"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="Album artwork" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:paddingEnd="8dp">
+
+        <TextView
+            android:id="@+id/dubfast_song_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Song title"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:ellipsize="end" />
+
+        <TextView
+            android:id="@+id/dubfast_artist_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Artist name"
+            android:textColor="#BDB5B0"
+            android:textSize="12sp"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:layout_marginTop="3dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="3dp">
+
+        <View
+            android:layout_width="3dp"
+            android:layout_height="8dp"
+            android:background="#FF8A32" />
+
+        <View
+            android:layout_width="3dp"
+            android:layout_height="16dp"
+            android:layout_marginStart="2dp"
+            android:background="#FF8A32" />
+
+        <View
+            android:layout_width="3dp"
+            android:layout_height="11dp"
+            android:layout_marginStart="2dp"
+            android:background="#FF8A32" />
+
+        <View
+            android:layout_width="3dp"
+            android:layout_height="6dp"
+            android:layout_marginStart="2dp"
+            android:background="#FF8A32" />
+    </LinearLayout>
+
+</LinearLayout>
